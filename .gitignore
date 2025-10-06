@@ -1,0 +1,45 @@
+# Compiled files
+# *.exe
+*.out
+*.o
+*.obj
+
+# Graphics output files
+# *.bmp
+# *.png
+# *.jpg
+# *.jpeg
+*.tga
+
+# 3D model files
+*.obj
+*.3ds
+*.dae
+
+# IDE files
+# .vscode/
+.vs/
+.idea/
+
+# Debug files
+*.pdb
+*.ilk
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directories
+# build/
+# bin/
+Debug/
+Release/
+
+# Rendered output
+# output/
+renders/
